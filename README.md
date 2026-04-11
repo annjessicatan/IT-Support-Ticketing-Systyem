@@ -237,7 +237,7 @@ it-ticketing-simulation/
 
 ## 👤 Author
 
-**Your Name**  
+**Ann Jessica Tan**  
 Aspiring IT Support Professional | Help Desk Analyst  
 - GitHub: [annjessicatan](https://github.com/annjessicatan)  
 - LinkedIn: [annjessicatan](https://linkedin.com/in/yourprofile)  
