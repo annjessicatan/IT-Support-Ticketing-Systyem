@@ -43,7 +43,7 @@ This project simulates a real-world IT help desk environment using **SpiceWorks*
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/0f668dd7-4dbe-45f9-a6fe-1a8ee85a1f39" alt="printer not working" width="1000"/>
+  <img src="https://github.com/annjessicatan/IT-Support-Ticketing-Systyem/blob/main/screenshots/ticket-1-printer.gif" alt="printer not working" width="1000"/>
 </p>
 
 ---
@@ -58,7 +58,10 @@ This project simulates a real-world IT help desk environment using **SpiceWorks*
 | **Resolution** | Escalated to QuickBooks Admin (Finance team) – IT coordinated |
 | **Key Takeaway** | Know when you *can't* resolve and who to escalate to |
 
-📸 `[screenshots/ticket-2.png]`
+<p align="center">
+  <img src="https://github.com/annjessicatan/IT-Support-Ticketing-Systyem/blob/main/screenshots/ticket-3-quickbooks.gif" alt="printer not working" width="1000"/>
+</p>
+
 
 ---
 
@@ -72,7 +75,9 @@ This project simulates a real-world IT help desk environment using **SpiceWorks*
 | **Resolution** | AutoArchive old emails, rebuilt Outlook profile |
 | **Key Takeaway** | Test OWA vs. desktop app to isolate issue |
 
-📸 `[screenshots/ticket-3.png]`
+<p align="center">
+  <img src="https://github.com/annjessicatan/IT-Support-Ticketing-Systyem/blob/main/screenshots/ticket-5-email.gif" alt="printer not working" width="1000"/>
+</p>
 
 ---
 
@@ -86,7 +91,9 @@ This project simulates a real-world IT help desk environment using **SpiceWorks*
 | **Resolution** | Issued spare laptop, ordered replacement charger |
 | **Key Takeaway** | Business continuity first, troubleshooting second |
 
-📸 `[screenshots/ticket-4.png]`
+<p align="center">
+  <img src="https://github.com/annjessicatan/IT-Support-Ticketing-Systyem/blob/main/screenshots/ticket-4-laptop.gif" alt="printer not working" width="1000"/>
+</p>
 
 ---
 
@@ -100,7 +107,9 @@ This project simulates a real-world IT help desk environment using **SpiceWorks*
 | **Resolution** | Reset password, killed sessions, enabled MFA, notified all staff |
 | **Key Takeaway** | Contain → Communicate → Investigate → Remediate |
 
-📸 `[screenshots/ticket-5.png]`
+<p align="center">
+  <img src="https://github.com/annjessicatan/IT-Support-Ticketing-Systyem/blob/main/screenshots/ticket-2-phishing.gif" alt="printer not working" width="1000"/>
+</p>
 
 ---
 
