@@ -41,6 +41,14 @@ This project simulates a real-world IT help desk environment using **SpiceWorks*
 | **Resolution** | Cleared print queue, restarted Print Spooler service |
 | **Key Takeaway** | Always check print queue before deeper troubleshooting |
 
+```
+Medium Priority because only one user affected, workaround exists (use another PC or printer), deadline is 4 hours away
+```
+
+### User's reply
+```
+“Yes, the job is stuck in queue with status ‘Error - Printing’. I haven’t tried another printer yet. Test page also fails.”
+```
 
 <p align="center">
   <img src="https://github.com/annjessicatan/IT-Support-Ticketing-Systyem/blob/main/screenshots/ticket-1-printer.gif" alt="printer not working" width="1000"/>
@@ -57,6 +65,18 @@ This project simulates a real-world IT help desk environment using **SpiceWorks*
 | **Root Cause** | Multiple failed logins triggered cloud lockout |
 | **Resolution** | Escalated to QuickBooks Admin (Finance team) – IT coordinated |
 | **Key Takeaway** | Know when you *can't* resolve and who to escalate to |
+
+
+```
+Priority: High (not Urgent because workaround exists? Actually, no workaround — payroll deadline → I’d pick Urgent)
+```
+
+### After user confirms “QuickBooks Online” 
+
+```
+First step: Log into QuickBooks Online Admin Console → check Failed Login Attempts log → unlock all 5 users from there.
+```  
+
 
 <p align="center">
   <img src="https://github.com/annjessicatan/IT-Support-Ticketing-Systyem/blob/main/screenshots/ticket-3-quickbooks.gif" alt="printer not working" width="1000"/>
@@ -123,7 +143,9 @@ This project simulates a real-world IT help desk environment using **SpiceWorks*
 | **Resolution** | Verified approval, deployed via remote software center |
 | **Key Takeaway** | Follow approval workflows, don't bypass policy |
 
-📸 `[screenshots/ticket-6.png]`
+<p align="center">
+  <img src="https://github.com/annjessicatan/IT-Support-Ticketing-Systyem/blob/main/screenshots/ticket-6-adobe.png" alt="printer not working" width="1000"/>
+</p>
 
 ---
 
@@ -137,7 +159,9 @@ This project simulates a real-world IT help desk environment using **SpiceWorks*
 | **Resolution** | Updated driver, changed power management settings |
 | **Key Takeaway** | Recurring issues need root cause, not just workarounds |
 
-📸 `[screenshots/ticket-7.png]`
+<p align="center">
+  <img src="https://github.com/annjessicatan/IT-Support-Ticketing-Systyem/blob/main/screenshots/ticket-7-wifi.png" alt="printer not working" width="1000"/>
+</p>
 
 ---
 
@@ -151,7 +175,10 @@ This project simulates a real-world IT help desk environment using **SpiceWorks*
 | **Resolution** | Reset password via remote admin, verified access |
 | **Key Takeaway** | Document after-hours response for SLA tracking |
 
-📸 `[screenshots/ticket-8.png]`
+<p align="center">
+  <img src="https://github.com/annjessicatan/IT-Support-Ticketing-Systyem/blob/main/screenshots/ticket-8-pwreset.gif" alt="printer not working" width="1000"/>
+</p>
+
 
 ---
 
@@ -166,9 +193,9 @@ it-ticketing-simulation/
 │   ├── ticket-3-quickbooks.gif
 │   ├── ticket-4-laptop.gif
 │   ├── ticket-5-emaiil.gif
-└── notes/
-    ├── resolution-templates.md
-    └── escalation-paths.md
+│   ├── ticket-6-adobe.png
+│   ├── ticket-7-wifi.png
+│   ├── ticket-8-pwreset.gif
 ```
 
 ---
@@ -212,8 +239,8 @@ it-ticketing-simulation/
 
 **Your Name**  
 Aspiring IT Support Professional | Help Desk Analyst  
-- GitHub: [yourusername](https://github.com/annjessicatan)  
-- LinkedIn: [yourlinkedin](https://linkedin.com/in/yourprofile)  
+- GitHub: [annjessicatan](https://github.com/annjessicatan)  
+- LinkedIn: [annjessicatan](https://linkedin.com/in/yourprofile)  
 - Portfolio Project Completed: April 2026
 
 ---
