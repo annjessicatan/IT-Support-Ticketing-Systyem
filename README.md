@@ -152,14 +152,11 @@ This project simulates a real-world IT help desk environment using **SpiceWorks*
 it-ticketing-simulation/
 ├── README.md
 ├── screenshots/
-│   ├── ticket-1.png
-│   ├── ticket-2.png
-│   ├── ticket-3.png
-│   ├── ticket-4.png
-│   ├── ticket-5.png
-│   ├── ticket-6.png
-│   ├── ticket-7.png
-│   └── ticket-8.png
+│   ├── ticket-1-printer.gif
+│   ├── ticket-2-phising.gif
+│   ├── ticket-3-quickbooks.gif
+│   ├── ticket-4-laptop.gif
+│   ├── ticket-5-emaiil.gif
 └── notes/
     ├── resolution-templates.md
     └── escalation-paths.md
